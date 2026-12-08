@@ -91,3 +91,6 @@ kbd {
 }
 
 .touch{display:none;gap:8px;justify-content:center;padding:10px}.touch button{font-size:20px;padding:14px 18px;border-radius:12px}@media(pointer:coarse){.touch{display:flex}.controls{display:none}}
+.touch{display:flex!important;flex-wrap:wrap}
+canvas{max-width:100%;height:auto}
+body{margin:0}
