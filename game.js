@@ -935,3 +935,4 @@ state = 'title';
 requestAnimationFrame(loop);
 
 document.querySelectorAll('.touch button').forEach(b=>{const k=b.dataset.k;b.addEventListener('pointerdown',e=>{e.preventDefault();window.dispatchEvent(new KeyboardEvent('keydown',{code:k}))});b.addEventListener('pointerup',()=>window.dispatchEvent(new KeyboardEvent('keyup',{code:k})))});
+document.querySelectorAll('.touch button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.k==='Enter'&&state==='title')loadLevel(0)}));
