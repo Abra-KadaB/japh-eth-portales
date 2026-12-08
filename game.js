@@ -933,3 +933,5 @@ level = LEVELS[0];
 loadLevel(0);
 state = 'title';
 requestAnimationFrame(loop);
+
+document.querySelectorAll('.touch button').forEach(b=>{const k=b.dataset.k;b.addEventListener('pointerdown',e=>{e.preventDefault();window.dispatchEvent(new KeyboardEvent('keydown',{code:k}))});b.addEventListener('pointerup',()=>window.dispatchEvent(new KeyboardEvent('keyup',{code:k})))});
