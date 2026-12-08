@@ -1,0 +1,12 @@
+{
+  "name": "japh-eth-portales",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototipo jugable de plataformas 2D inspirado en el cómic Japh & Eth",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory src",
+    "check": "node --check src/game.js",
+    "test": "python3 scripts/prueba-navegador.py"
+  },
+  "license": "MIT"
+}
